@@ -62,8 +62,11 @@ ping-pong-game/
 
 ```bash
 git clone https://github.com/Fayyaz6137/Ping_Pong_Game_Python.git
+
 cd ping-pong-game
+
 pip install -r requirements.txt
+
 python main.py
 ```
 
