@@ -1,0 +1,8 @@
+services:
+  ping-pong-game:
+    build: .
+    container_name: ping_pong_game
+    environment:
+      - DISPLAY=host.docker.internal:0.0
+    volumes:
+      - .:/app
